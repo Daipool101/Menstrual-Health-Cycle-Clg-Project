@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Menstrual Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Menstrual Cycle Tracker</h2>
+
+<a href="tips.html">Health Tips</a>
+
+</nav>
+
+<div class="container">
+
+<h3>Track Your Period</h3>
+
+<label>Period Start Date</label>
+
+<input type="date" id="start">
+
+<label>Period End Date</label>
+
+<input type="date" id="end">
+
+<label>Cycle Length</label>
+
+<input type="number" id="cycle" value="28">
+
+<button onclick="calculate()">Predict Next Period</button>
+
+<h3 id="result"></h3>
+
+<hr>
+
+<h3>Mood Tracker 😊</h3>
+
+<select id="mood">
+
+<option>Happy</option>
+<option>Sad</option>
+<option>Tired</option>
+<option>Energetic</option>
+
+</select>
+
+<button onclick="saveMood()">Save Mood</button>
+
+<p id="moodResult"></p>
+
+<hr>
+
+<h3>Symptoms Tracker 🤕</h3>
+
+<label><input type="checkbox" value="Cramps" class="sym">Cramps</label>
+
+<label><input type="checkbox" value="Headache" class="sym">Headache</label>
+
+<label><input type="checkbox" value="Acne" class="sym">Acne</label>
+
+<label><input type="checkbox" value="Back Pain" class="sym">Back Pain</label>
+
+<br><br>
+
+<button onclick="saveSymptoms()">Save Symptoms</button>
+
+<p id="symptomResult"></p>
+
+<hr>
+
+<h3>Cycle History 📊</h3>
+
+<ul id="history"></ul>
+
+<hr>
+
+<button onclick="reminder()">Set Period Reminder 🔔</button>
+
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

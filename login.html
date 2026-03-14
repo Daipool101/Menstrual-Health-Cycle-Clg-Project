@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Login</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h2>Menstrual Health Tracker</h2>
+
+<input type="text" id="username" placeholder="Username">
+
+<input type="password" id="password" placeholder="Password ">
+
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+</div>
+
+<script>
+
+function login(){
+
+let user=document.getElementById("username").value;
+let pass=document.getElementById("password").value;
+
+let namePattern=/^[A-Za-z]+$/;
+let passPattern=/^[0-9]+$/;
+
+if(user=="" || pass==""){
+
+document.getElementById("msg").innerHTML="Please fill all fields";
+return;
+
+}
+
+if(!namePattern.test(user)){
+
+document.getElementById("msg").innerHTML="Username must contain only letters";
+return;
+
+}
+
+if(!passPattern.test(pass)){
+
+document.getElementById("msg").innerHTML="Password must contain only numbers";
+return;
+
+}
+
+localStorage.setItem("username",user);
+
+window.location="index.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
